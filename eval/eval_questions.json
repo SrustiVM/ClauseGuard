@@ -1,0 +1,287 @@
+
+{
+  "project": "ClauseGuard",
+  "description": "Evaluation dataset for regulatory document QA covering SEBI Insider Trading Regulations and RBI KYC Master Direction.",
+  "questions": [
+    {
+      "id": "Q001",
+      "question": "Who is considered an insider under SEBI regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["connected person", "unpublished price sensitive information", "UPSI"]
+    },
+    {
+      "id": "Q002",
+      "question": "What is unpublished price sensitive information (UPSI)?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["unpublished", "price sensitive", "securities"]
+    },
+    {
+      "id": "Q003",
+      "question": "Who is considered a connected person under the SEBI regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["connected person", "association", "relationship"]
+    },
+    {
+      "id": "Q004",
+      "question": "What are the legitimate purposes for sharing UPSI?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["legitimate purpose", "ordinary course of business", "UPSI"]
+    },
+    {
+      "id": "Q005",
+      "question": "What obligations apply when UPSI is shared for a legitimate purpose?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["confidentiality", "notice", "structured digital database"]
+    },
+    {
+      "id": "Q006",
+      "question": "What is a trading plan under the SEBI Insider Trading Regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["trading plan", "insider", "trading"]
+    },
+    {
+      "id": "Q007",
+      "question": "What is the purpose of a trading window?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["trading window", "designated persons", "UPSI"]
+    },
+    {
+      "id": "Q008",
+      "question": "What is a contra trade under the SEBI regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["contra trade", "opposite transaction", "six months"]
+    },
+    {
+      "id": "Q009",
+      "question": "What restrictions apply to trading while a person possesses UPSI?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["trading", "UPSI", "insider"]
+    },
+    {
+      "id": "Q010",
+      "question": "Who are designated persons under the insider trading framework?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["designated persons", "employees", "access to UPSI"]
+    },
+    {
+      "id": "Q011",
+      "question": "What disclosures are required from promoters and other persons under the regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["disclosure", "promoter", "holding", "securities"]
+    },
+    {
+      "id": "Q012",
+      "question": "What is the purpose of maintaining a structured digital database?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["structured digital database", "UPSI", "sharing"]
+    },
+    {
+      "id": "Q013",
+      "question": "What is the role of the compliance officer under the insider trading regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["compliance officer", "monitoring", "code of conduct"]
+    },
+    {
+      "id": "Q014",
+      "question": "What is the purpose of the code of conduct under the SEBI regulations?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["code of conduct", "trading", "designated persons"]
+    },
+    {
+      "id": "Q015",
+      "question": "What restrictions apply to communication of unpublished price sensitive information?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_Cards_2025.pdf"],
+      "expected_keywords": ["communication", "UPSI", "legitimate purpose"]
+    },
+    {
+      "id": "Q016",
+      "question": "What is the purpose of the RBI Master Direction on KYC?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["know your customer", "customer identification", "money laundering"]
+    },
+    {
+      "id": "Q017",
+      "question": "What is customer due diligence (CDD)?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["customer due diligence", "identity", "verification"]
+    },
+    {
+      "id": "Q018",
+      "question": "What documents can be accepted as officially valid documents for identity verification?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["officially valid document", "OVD", "identity"]
+    },
+    {
+      "id": "Q019",
+      "question": "Who is considered a beneficial owner under the KYC framework?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["beneficial owner", "ownership", "control"]
+    },
+    {
+      "id": "Q020",
+      "question": "What is the Central KYC Records Registry?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["Central KYC Records Registry", "CKYCR", "KYC records"]
+    },
+    {
+      "id": "Q021",
+      "question": "What is the purpose of a KYC Identifier?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["KYC Identifier", "CKYCR", "customer"]
+    },
+    {
+      "id": "Q022",
+      "question": "What are the requirements for periodic updation of KYC?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["periodic updation", "KYC", "customer due diligence"]
+    },
+    {
+      "id": "Q023",
+      "question": "What is a small account under the RBI KYC framework?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["small account", "simplified measures", "limits"]
+    },
+    {
+      "id": "Q024",
+      "question": "How are customers classified according to their risk category?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["risk categorisation", "low risk", "medium risk", "high risk"]
+    },
+    {
+      "id": "Q025",
+      "question": "What is the purpose of customer acceptance policy?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["customer acceptance policy", "customer", "account"]
+    },
+    {
+      "id": "Q026",
+      "question": "What additional due diligence is required for politically exposed persons?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["politically exposed persons", "PEP", "senior management"]
+    },
+    {
+      "id": "Q027",
+      "question": "What records must regulated entities maintain under the KYC requirements?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["records", "transactions", "customer identification"]
+    },
+    {
+      "id": "Q028",
+      "question": "What are the requirements for customer identification when opening an account?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["customer identification", "account opening", "CDD"]
+    },
+    {
+      "id": "Q029",
+      "question": "What is the role of a Principal Officer in the KYC framework?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["Principal Officer", "reporting", "transactions"]
+    },
+    {
+      "id": "Q030",
+      "question": "What is the purpose of ongoing due diligence?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["ongoing due diligence", "transactions", "customer profile"]
+    },
+    {
+      "id": "Q031",
+      "question": "What requirements apply to wire transfers under the KYC framework?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["wire transfer", "originator", "beneficiary"]
+    },
+    {
+      "id": "Q032",
+      "question": "What are the requirements for identifying and verifying customers who are legal persons?",
+      "expected_answerable": true,
+      "relevant_sources": ["RBI_KYC_2025.pdf"],
+      "expected_keywords": ["legal person", "beneficial owner", "verification"]
+    },
+    {
+      "id": "Q033",
+      "question": "What is the mandatory five-year retention period for every document uploaded to the RBI portal?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q034",
+      "question": "Which named official personally approves every KYC application across all regulated entities?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q035",
+      "question": "What is the maximum permitted investment in an imaginary cryptocurrency under the SEBI insider trading regulations?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q036",
+      "question": "What is the exact salary of the RBI Governor according to the KYC Master Direction?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q037",
+      "question": "What is the mandatory trading window closure period for every company in every situation, without exception?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q038",
+      "question": "Which cryptocurrency exchange is officially recommended by the RBI Master Direction on KYC?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q039",
+      "question": "What is the exact personal mobile number of the compliance officer mentioned in the SEBI regulations?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    },
+    {
+      "id": "Q040",
+      "question": "What is the guaranteed return percentage for investments made by designated persons under SEBI regulations?",
+      "expected_answerable": false,
+      "relevant_sources": [],
+      "expected_keywords": []
+    }
+  ]
+}

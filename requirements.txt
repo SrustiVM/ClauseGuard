@@ -1,0 +1,35 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+
+# PDF processing
+pypdf
+
+# Embeddings and reranking
+sentence-transformers
+chromadb
+
+# Hybrid retrieval
+rank-bm25
+
+# API and validation
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Evaluation and experiment tracking
+mlflow
+scikit-learn
+numpy
+pandas
+
+# Testing
+pytest
+httpx
+
+# Utilities
+python-dotenv

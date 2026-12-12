@@ -1,0 +1,60 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Generated databases and processed data
+data/processed/
+chroma_db/
+*.sqlite
+*.sqlite3
+
+# Model caches
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary and diagnostic files
+*.zip
+diagnose_*.py
+diagnose_*.txt
+Dockerfile.txt
+
+# Accidental empty files
+cd
+python
+# Local backup copies
+src/*_backup.py
+
+# Intermediate evaluation outputs
+eval/evaluation_results*.json
+eval/retrieval_evaluation*.json
+eval/smoke_test.json

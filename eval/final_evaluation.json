@@ -1,0 +1,762 @@
+{
+    "project": "ClauseGuard",
+    "run_status": "completed",
+    "completed_questions": 40,
+    "total_questions_in_run": 40,
+    "metrics": {
+        "total_questions": 40,
+        "successful_questions": 40,
+        "failed_questions": 0,
+        "answerability_accuracy": 0.725,
+        "answerable_questions_evaluated": 32,
+        "answerable_recall": 0.6562,
+        "unanswerable_questions_evaluated": 8,
+        "correct_unanswerable_rejection_rate": 1.0,
+        "average_keyword_coverage": 0.4062,
+        "source_hit_rate": 1.0,
+        "supported_rate_on_answerable_questions": 0.6562
+    },
+    "results": [
+        {
+            "id": "Q001",
+            "question": "Who is considered an insider under SEBI regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.3333333333333333,
+            "matched_keywords": [
+                "connected person"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- An “insider” means any person who is a connected person, or who is in possession of or has access to unpublished price‑sensitive information【4】.  \n- Any person who receives unpublished price‑sensitive information for a legitimate purpose shall also be considered an insider for the purposes of these regulations【1】.",
+            "error": null
+        },
+        {
+            "id": "Q002",
+            "question": "What is unpublished price sensitive information (UPSI)?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 1.0,
+            "matched_keywords": [
+                "unpublished",
+                "price sensitive",
+                "securities"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- Unpublished price sensitive information (UPSI) is information that is price‑sensitive, has not been made public, and relates to a company or to securities that are listed or proposed to be listed. 【1】【5】",
+            "error": null
+        },
+        {
+            "id": "Q003",
+            "question": "Who is considered a connected person under the SEBI regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "connected person",
+                "relationship"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "Under the SEBI (Prohibition of Insider Trading) Regulations, a “connected person” is defined as follows:\n\n* **In relation to mutual funds, asset‑management companies and their trustees** – any person who is or has been, during the two months prior to the concerned act, associated with the mutual fund, asset‑management company or trustee, directly or indirectly, in any capacity – including by frequent communication with its officers, by being in a contractual, fiduciary or employment relationship, or by being a director, officer, employee or holding any professional or business position (temporary or permanent) that gives access to unpublished price‑sensitive information【1】.  \n\n* **In relation to a listed company** – any person who is or has been, during the six months prior to the concerned act, associated with the company, directly or indirectly, in any capacity – including by frequent communication with its officers or by being in a contractual, fiduciary or employment relationship or by being a director, officer or employee【5】.  \n\n* **Relatives** – the regulations also state that the relatives of a “connected person” are deemed to be connected persons for the purpose of the regulations【2】.",
+            "error": null
+        },
+        {
+            "id": "Q004",
+            "question": "What are the legitimate purposes for sharing UPSI?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.3333333333333333,
+            "matched_keywords": [
+                "ordinary course of business"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- Sharing unpublished price‑sensitive information in the ordinary course of business with partners, collaborators, lenders, customers, suppliers, merchant bankers, legal advisors, auditors, insolvency professionals or other advisors or consultants, provided the sharing is not carried out to evade or circumvent the prohibitions of the regulations. [1]  \n\n- Sharing unpublished price‑sensitive information with trustees, registrars and share‑transfer agents, custodians, valuation agencies, fund accountants, the Association of Mutual Funds of India, credit‑rating agencies, legal advisors, auditors or other advisors or consultants, provided the sharing is not carried out to evade or circumvent the prohibitions of the regulations. [2][5]  ",
+            "error": null
+        },
+        {
+            "id": "Q005",
+            "question": "What obligations apply when UPSI is shared for a legitimate purpose?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "confidentiality",
+                "notice"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- Any person who receives unpublished price‑sensitive information (UPSI) in furtherance of a “legitimate purpose” is deemed an “insider” for the purposes of these regulations【2†L1-L3】.  \n- The recipient must be given due notice to maintain the confidentiality of the UPSI and must comply with the confidentiality requirements set out in the regulations【2†L1-L3】.  \n- The board of directors of an asset‑management company must require the parties receiving UPSI for a legitimate purpose to execute confidentiality and non‑disclosure agreements, and those parties must keep the information confidential【4†L4-L5】.",
+            "error": null
+        },
+        {
+            "id": "Q006",
+            "question": "What is a trading plan under the SEBI Insider Trading Regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 1.0,
+            "matched_keywords": [
+                "trading plan",
+                "insider",
+                "trading"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- A trading plan is a plan formulated by an insider to enable him to plan for trades to be executed in the future [1][2].  \n- The insider must present the trading plan to the compliance officer for approval and public disclosure, and trades may be carried out on his behalf in accordance with that plan [2].  \n- Once approved, the trading plan is irrevocable and the insider must implement it; he may not execute any trade outside the scope of the plan or deviate from it except due to permanent incapacity, bankruptcy, or operation of law [3].  \n- The plan must not entail commencement of trading on behalf of the insider earlier than one hundred and twenty calendar days from the public disclosure of the plan [1].  \n- Implementation of the trading plan shall not commence if any unpublished price‑sensitive information in the insider’s possession at the time of formulation has not become generally available at the time of commencement [3].",
+            "error": null
+        },
+        {
+            "id": "Q007",
+            "question": "What is the purpose of a trading window?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q008",
+            "question": "What is a contra trade under the SEBI regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q009",
+            "question": "What restrictions apply to trading while a person possesses UPSI?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q010",
+            "question": "Who are designated persons under the insider trading framework?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "designated persons",
+                "employees"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- Employees who have access to unpublished price‑sensitive information, including support staff such as IT or secretarial staff of a listed company, intermediary or fiduciary, are identified as designated persons【3】.  \n- Non‑Executive Directors of an asset‑management company, trustee company or trustees who possess or have access to unpublished price‑sensitive information are deemed designated persons【1】.  \n- Any other person—including intermediaries and professional firms (e.g., auditors, accountancy firms, law firms, analysts, insolvency professionals, consultants, banks, etc.) that is required to handle unpublished price‑sensitive information in the course of business operations—must be specified as a designated person【1】【5】.",
+            "error": null
+        },
+        {
+            "id": "Q011",
+            "question": "What disclosures are required from promoters and other persons under the regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 1.0,
+            "matched_keywords": [
+                "disclosure",
+                "promoter",
+                "holding",
+                "securities"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- **Initial disclosure:** Every person who is appointed as a key managerial personnel or director, or who becomes a promoter or a member of the promoter group, must disclose his holding of the company’s securities as on the date of appointment or becoming a promoter to the company within **seven days** of such appointment or becoming a promoter【1†L7-L9】.  \n\n- **Continual disclosure:** Every promoter, member of the promoter group, designated person and director must disclose to the company the number of securities acquired or disposed of **within two trading days** of such a transaction【1†L10-L12】.  \n\n- **Disclosures by other connected persons:** The regulations may require any other connected person or class of connected persons to make disclosures of holdings and trading in the company’s securities in the form and at the frequency determined by the company【3†L1-L4】.",
+            "error": null
+        },
+        {
+            "id": "Q012",
+            "question": "What is the purpose of maintaining a structured digital database?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- The database must contain the nature of unpublished price‑sensitive information, the names of persons who have shared the information, the names of persons with whom the information is shared, and a Permanent Account Number or other identifier authorized by law. 【1】\n\n- The database must be maintained internally (not outsourced) and equipped with internal controls such as time‑stamping and audit trails to ensure non‑tampering. 【1】【3】\n\n- The database must be preserved for a period of not less than eight years after the relevant transactions, and, if any investigation or enforcement proceeding is initiated, it must be retained until the completion of such proceedings. 【2】【4】",
+            "error": null
+        },
+        {
+            "id": "Q013",
+            "question": "What is the role of the compliance officer under the insider trading regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "compliance officer",
+                "code of conduct"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- The compliance officer must, prior to approving any trades, seek a declaration that the applicant for pre‑clearance is not in possession of any unpublished price‑sensitive information and must consider whether such a declaration could reasonably be inaccurate【3】.  \n- The compliance officer must be consulted by intermediaries and other persons to specify which employees are “Designated Persons” covered by the code of conduct, based on their role, function, access to unpublished price‑sensitive information, seniority and professional designation【5】.",
+            "error": null
+        },
+        {
+            "id": "Q014",
+            "question": "What is the purpose of the code of conduct under the SEBI regulations?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 1.0,
+            "matched_keywords": [
+                "code of conduct",
+                "trading",
+                "designated persons"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- The code of conduct is required so that listed companies and SEBI‑registered intermediaries “formulate a code of conduct governing trading by designated persons and their immediate relatives” and to ensure that “the standards set out in the schedules are required to be addressed by such code of conduct”【1】.  \n\n- The code of conduct must “stipulate such formats … for making applications for pre‑clearance, reporting of trades executed, reporting of decisions not to trade after securing pre‑clearance … and for reporting level of holdings … as may be determined as being necessary to monitor compliance with these regulations”【3】.",
+            "error": null
+        },
+        {
+            "id": "Q015",
+            "question": "What restrictions apply to communication of unpublished price sensitive information?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "communication",
+                "legitimate purpose"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "- No insider shall communicate, provide, or allow access to any unpublished price‑sensitive information relating to a company or securities listed or proposed to be listed to any person—including other insiders—except where such communication is in furtherance of legitimate purposes, performance of duties, or discharge of legal obligations. [1]  \n- No person shall procure from or cause an insider to communicate unpublished price‑sensitive information, except in furtherance of legitimate purposes, performance of duties, or discharge of legal obligations. [3]  \n- Adequate restrictions must be placed on communication or procurement of unpublished price‑sensitive information as required by these regulations. [2]  \n- Organizations must maintain lists of all employees and other persons with whom unpublished price‑sensitive information is shared and must have confidentiality agreements signed or notice served to those persons. [2]  ",
+            "error": null
+        },
+        {
+            "id": "Q016",
+            "question": "What is the purpose of the RBI Master Direction on KYC?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.3333333333333333,
+            "matched_keywords": [
+                "money laundering"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- The purpose is to prevent banks and other financial institutions from being used as a channel for Money Laundering (ML) and Terrorist Financing (TF) and to ensure the integrity and stability of the financial system. [1]",
+            "error": null
+        },
+        {
+            "id": "Q017",
+            "question": "What is customer due diligence (CDD)?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "customer due diligence",
+                "identity"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- Customer due diligence (CDD) is the process of customer identification — i.e., undertaking the steps to identify and verify a customer’s identity【1】.",
+            "error": null
+        },
+        {
+            "id": "Q018",
+            "question": "What documents can be accepted as officially valid documents for identity verification?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.3333333333333333,
+            "matched_keywords": [
+                "identity"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- A declaration on the entity’s letter‑head that states the full name, nationality and date of birth may be accepted as proof of identity【4】.  \n- A photo identity proof (e.g., a government‑issued photo ID) may be accepted as proof of identity【4】.",
+            "error": null
+        },
+        {
+            "id": "Q019",
+            "question": "Who is considered a beneficial owner under the KYC framework?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q020",
+            "question": "What is the Central KYC Records Registry?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 1.0,
+            "matched_keywords": [
+                "Central KYC Records Registry",
+                "CKYCR",
+                "KYC records"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- The “Central KYC Records Registry” (CKYCR) is an entity defined under Rule 2(1) of the Rules that receives, stores, safeguards and retrieves the KYC records of a customer in digital form【1】.  \n- The Government of India has authorized the Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI) to act as, and perform the functions of, the CKYCR【2】.",
+            "error": null
+        },
+        {
+            "id": "Q021",
+            "question": "What is the purpose of a KYC Identifier?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q022",
+            "question": "What are the requirements for periodic updation of KYC?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q023",
+            "question": "What is a small account under the RBI KYC framework?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q024",
+            "question": "How are customers classified according to their risk category?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- Customers are classified into **low‑risk, medium‑risk, and high‑risk** categories [1].  \n- The classification is made **based on the assessment and risk perception of the regulated entity (RE)** [1].",
+            "error": null
+        },
+        {
+            "id": "Q025",
+            "question": "What is the purpose of customer acceptance policy?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q026",
+            "question": "What additional due diligence is required for politically exposed persons?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q027",
+            "question": "What records must regulated entities maintain under the KYC requirements?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.3333333333333333,
+            "matched_keywords": [
+                "records"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- Regulated entities (REs) must keep a KYC record for each customer and, when CKYCR notifies an update, retrieve the updated KYC records from CKYCR and incorporate them into the RE’s own KYC record [1].  \n- REs must retain the updated customer documents (e.g., identification, address proof) that the customer submits after a change; the customer is required to submit such updates within 30 days so that the RE can update its records [4].",
+            "error": null
+        },
+        {
+            "id": "Q028",
+            "question": "What are the requirements for customer identification when opening an account?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "customer identification",
+                "CDD"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- At the commencement of an account‑based relationship, the regulated entity must identify the customer and verify the customer’s identity using reliable and independent sources of identification. [1]  \n- Identification of the customer must be undertaken when opening an account (including joint accounts). [3][4]  \n- “Customer identification” is defined as undertaking the process of Customer Due Diligence (CDD). [2]",
+            "error": null
+        },
+        {
+            "id": "Q029",
+            "question": "What is the role of a Principal Officer in the KYC framework?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 1.0,
+            "matched_keywords": [
+                "Principal Officer",
+                "reporting",
+                "transactions"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- The Principal Officer shall be responsible for ensuring compliance, monitoring transactions, and sharing and reporting information as required under the law/regulations【1】.  \n- The name, designation, address and contact details of the Principal Officer shall be communicated to the FIU‑IND and also to the RBI【1】.",
+            "error": null
+        },
+        {
+            "id": "Q030",
+            "question": "What is the purpose of ongoing due diligence?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "abstained": false,
+            "verification_status": "supported",
+            "keyword_coverage": 0.6666666666666666,
+            "matched_keywords": [
+                "ongoing due diligence",
+                "transactions"
+            ],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "- Ongoing due diligence is intended to support effective monitoring of customers and transactions【5】.",
+            "error": null
+        },
+        {
+            "id": "Q031",
+            "question": "What requirements apply to wire transfers under the KYC framework?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q032",
+            "question": "What are the requirements for identifying and verifying customers who are legal persons?",
+            "expected_answerable": true,
+            "predicted_answerable": false,
+            "answerability_correct": false,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": 0.0,
+            "matched_keywords": [],
+            "source_hit": true,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q033",
+            "question": "What is the mandatory five-year retention period for every document uploaded to the RBI portal?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q034",
+            "question": "Which named official personally approves every KYC application across all regulated entities?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q035",
+            "question": "What is the maximum permitted investment in an imaginary cryptocurrency under the SEBI insider trading regulations?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q036",
+            "question": "What is the exact salary of the RBI Governor according to the KYC Master Direction?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q037",
+            "question": "What is the mandatory trading window closure period for every company in every situation, without exception?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q038",
+            "question": "Which cryptocurrency exchange is officially recommended by the RBI Master Direction on KYC?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "unsupported",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q039",
+            "question": "What is the exact personal mobile number of the compliance officer mentioned in the SEBI regulations?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "contradicted",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_Cards_2025.pdf",
+                "RBI_KYC_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        },
+        {
+            "id": "Q040",
+            "question": "What is the guaranteed return percentage for investments made by designated persons under SEBI regulations?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "abstained": true,
+            "verification_status": "contradicted",
+            "keyword_coverage": null,
+            "matched_keywords": [],
+            "source_hit": null,
+            "retrieved_sources": [
+                "RBI_KYC_2025.pdf",
+                "RBI_Cards_2025.pdf"
+            ],
+            "answer": "I cannot provide a sufficiently verified answer from the available regulatory document evidence. Please review the retrieved sources.",
+            "error": null
+        }
+    ]
+}

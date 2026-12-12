@@ -1,0 +1,38 @@
+
+# Git
+.git/
+.gitignore
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.zip
+diagnose_*.py
+diagnose_*.txt
+Dockerfile.txt
+
+# Generated data and model caches
+data/processed/
+chroma_db/
+.cache/
+models/
+mlruns/
+mlartifacts/
